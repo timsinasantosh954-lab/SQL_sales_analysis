@@ -85,8 +85,11 @@ Select *from transactions
 where   sale_date='2022-11-05'
 
 --Write a SQL query to retrieve all transactions where the category is 'Clothing' and the quantity sold is more than 10 in the month of Nov-2022.
-Select *from transactions where  category='Clothing' and quantity>2 
+
+Select *from transactions 
+where  category='Clothing' and quantity>2 
 AND sale_date BETWEEN '2022-11-01' AND '2022-11-30'; 
+
 --Write a SQL query to calculate the total sales (total_sale) for each category.
 Select category, Sum(total_sale) as Total_sales
 from 
